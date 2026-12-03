@@ -1,12 +1,12 @@
 # OffCode Privacy Policy
 
-Updated October 12, 2026
+Updated December 3, 2026
 
 OffCode is an offline coding-practice app for macOS. It does not require an account and does not include advertising, tracking, or usage analytics.
 
 ## Data on your Mac
 
-OffCode stores solved-problem progress in a local `progress.json` file. Editor text is not retained as a saved draft when you leave a problem or change languages. Running a solution creates temporary local files, which are removed after a completed run.
+OffCode stores solved-problem progress on your Mac. Version 1.0.5 and later also save your editor drafts by problem and language, so you can resume your work. Running a solution creates temporary local files, which are removed after a completed run.
 
 OffCode does not send your solutions or progress to a server for execution or storage.
 
@@ -16,7 +16,7 @@ Python solutions run locally using a bundled interpreter. Go solutions compile l
 
 ## Removing local data
 
-You can remove saved progress by deleting OffCode's `progress.json` file from its Application Support folder. For the Mac App Store version, that folder is inside OffCode's sandbox container under your user Library. Removing the app alone may leave local progress on your Mac.
+Use Reset code in the editor to clear the draft for the current problem and language. To remove all saved drafts and solved progress, quit OffCode and remove its `offcode` data folder under Application Support in OffCode’s sandbox container, under your user Library. Removing the app alone may leave those files on your Mac.
 
 ## Support
 
